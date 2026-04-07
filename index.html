@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Developer Profile</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="profile-container">
+      <header>
+        <div class="avatar">JS</div>
+        <h1>John Smith</h1>
+        <p class="tagline">Full Stack Developer in Training</p>
+      </header>
+
+      <section class="content">
+        <div class="badge">CI/CD Enabled</div>
+        <p>
+          Welcome to my automated deployment lab. This site updates itself every
+          time I push code to GitHub.
+        </p>
+
+        <div class="skills">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>Git</span>
+        </div>
+      </section>
+
+      <footer>
+        <p>Last Deployment: <span id="date"></span></p>
+      </footer>
+    </div>
+
+    <script>
+      // Simple JS to show the current date
+      document.getElementById("date").innerText =
+        new Date().toLocaleDateString();
+    </script>
+  </body>
+</html>
